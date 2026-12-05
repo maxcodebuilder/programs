@@ -1084,6 +1084,8 @@ while running:
                     game.cookies_baked = 0
                     game.manual_clicks = 0
                     game.golden_collected = 0
+                    game.cps_override = None
+                    game.global_multiplier = 1.0
                     game.start_time = time.time()
                     game.win = False
                     restart_confirm = False
